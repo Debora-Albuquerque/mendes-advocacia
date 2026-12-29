@@ -22,7 +22,7 @@ export function PracticeAreas() {
     <section id="areas" className="bg-[#F8F7F4] py-16 md:py-24 scroll-mt-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl">
-          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#B8925A]">
+          <p className="text-sm font-semibold uppercase tracking-[0.16em] text-[#7D6033]">
             Áreas de Atuação
           </p>
           <h2 className="mt-2 font-serif text-3xl sm:text-4xl font-semibold text-[#111827] leading-tight">
@@ -40,15 +40,17 @@ export function PracticeAreas() {
             return (
               <article
                 key={area.id}
-                className="bg-[#FFFFFF] border border-[#E5E2DC] rounded-xl p-7 transition-colors hover:border-[#B8925A]/60"
+                className="bg-[#FFFFFF] border border-[#E5E2DC] rounded-xl p-5 sm:p-7 transition-colors hover:border-[#7D6033]/60"
               >
-                <div className="w-11 h-11 rounded-lg bg-[#F8F7F4] border border-[#E5E2DC] flex items-center justify-center mb-5">
-                  <Icon className="w-5 h-5 text-[#B8925A]" strokeWidth={1.75} />
+                <div className="flex items-center gap-3.5 md:block">
+                  <div className="w-10 h-10 md:w-11 md:h-11 rounded-lg bg-[#F8F7F4] border border-[#E5E2DC] flex items-center justify-center shrink-0 md:mb-5">
+                    <Icon className="w-5 h-5 text-[#7D6033]" strokeWidth={1.75} />
+                  </div>
+                  <h3 className="font-serif text-xl font-semibold text-[#111827] leading-snug">
+                    {area.title}
+                  </h3>
                 </div>
-                <h3 className="font-serif text-xl font-semibold text-[#111827] leading-snug">
-                  {area.title}
-                </h3>
-                <p className="mt-3 text-sm sm:text-base text-[#4B5563] leading-relaxed">
+                <p className="mt-3 text-base text-[#4B5563] leading-relaxed">
                   {area.description}
                 </p>
               </article>
