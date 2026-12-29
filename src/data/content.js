@@ -59,7 +59,7 @@ export const OFFICE_PILLARS = [
     description: 'Contato próximo com os advogados responsáveis pela condução do seu caso.',
   },
   {
-    title: 'Transparência total no acompanhamento processual',
+    title: 'Transparência no acompanhamento processual',
     description: 'Comunicação clara, objetiva e sem juridiquês em todas as movimentações.',
   },
   {

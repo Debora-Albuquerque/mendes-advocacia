@@ -30,21 +30,21 @@ export function Hero() {
                 href={WHATSAPP_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center px-6 py-3.5 rounded-lg bg-[#B8925A] hover:bg-[#9E7B47] text-[#0E1A2B] font-semibold text-sm sm:text-base transition-colors"
+                className="inline-flex items-center justify-center min-h-[44px] px-6 py-3 rounded-lg bg-[#B8925A] hover:bg-[#9E7B47] text-[#0E1A2B] font-semibold text-base transition-colors"
               >
-                Agendar consulta jurídica
+                Entrar em contato
               </a>
 
               <a
                 href="#areas"
-                className="inline-flex items-center text-sm sm:text-base font-medium text-[#F8F7F4] hover:text-[#D4B07A] transition-colors"
+                className="inline-flex items-center min-h-[44px] px-2 text-base font-medium text-[#F8F7F4] hover:text-[#D4B07A] transition-colors"
               >
                 Ver áreas de atuação →
               </a>
             </div>
 
-            <div className="border-t border-white/10 pt-5 mt-6 text-xs text-slate-300 tracking-wide">
-              OAB/SP 000.000 &nbsp;•&nbsp; Atuação Preventiva e Contenciosa &nbsp;•&nbsp; Sigilo Absoluto
+            <div className="border-t border-white/10 pt-5 mt-6 text-sm text-slate-300 tracking-wide">
+              OAB/SP 000.000 &nbsp;•&nbsp; Atuação Preventiva e Contenciosa &nbsp;•&nbsp; Sigilo profissional
             </div>
           </div>
 
@@ -53,6 +53,8 @@ export function Hero() {
             <img
               src="/fotos/advocacia-hero.jpg"
               alt="Ambiente do escritório Mendes & Nogueira Advocacia"
+              width={1200}
+              height={900}
               className="w-full aspect-[4/3] md:aspect-[4/3] lg:aspect-[16/11] object-cover object-center rounded-xl border border-white/10"
             />
           </div>

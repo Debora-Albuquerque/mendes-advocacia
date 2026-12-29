@@ -13,13 +13,15 @@ export function AboutOffice() {
             <img
               src="/fotos/detalhe-juridico.jpg"
               alt="Detalhes arquitetônicos e jurídicos do escritório Mendes & Nogueira"
+              width={1000}
+              height={1000}
               className="w-full aspect-[4/3] lg:aspect-[4/4] object-cover rounded-xl border border-[#E5E2DC]"
             />
           </div>
 
           {/* Conteúdo Institucional */}
           <div className="lg:col-span-7">
-            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#B8925A]">
+            <p className="text-sm font-semibold uppercase tracking-[0.16em] text-[#7D6033]">
               O Escritório
             </p>
             <h2 className="mt-2 font-serif text-3xl sm:text-4xl font-semibold text-[#111827] leading-tight">
@@ -45,13 +47,13 @@ export function AboutOffice() {
                 return (
                   <div key={pillar.title} className="flex items-start gap-4">
                     <div className="w-9 h-9 rounded-lg bg-[#F8F7F4] border border-[#E5E2DC] flex items-center justify-center shrink-0 mt-0.5">
-                      <Icon className="w-4 h-4 text-[#B8925A]" strokeWidth={1.8} />
+                      <Icon className="w-4 h-4 text-[#7D6033]" strokeWidth={1.8} />
                     </div>
                     <div>
                       <h3 className="font-sans text-base font-semibold text-[#111827]">
                         {pillar.title}
                       </h3>
-                      <p className="mt-1 text-sm text-[#4B5563] leading-relaxed">
+                      <p className="mt-1 text-sm sm:text-base text-[#4B5563] leading-relaxed">
                         {pillar.description}
                       </p>
                     </div>

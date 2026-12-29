@@ -5,7 +5,7 @@ export function HowWeWork() {
     <section id="como-atuamos" className="bg-[#F8F7F4] py-16 md:py-24 scroll-mt-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl">
-          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#B8925A]">
+          <p className="text-sm font-semibold uppercase tracking-[0.16em] text-[#7D6033]">
             Como Atuamos
           </p>
           <h2 className="mt-2 font-serif text-3xl sm:text-4xl font-semibold text-[#111827] leading-tight">
@@ -19,13 +19,13 @@ export function HowWeWork() {
               key={step.number}
               className="bg-[#FFFFFF] border border-[#E5E2DC] rounded-xl p-7 flex flex-col"
             >
-              <span className="font-serif text-3xl font-semibold text-[#B8925A]">
+              <span className="font-serif text-3xl font-semibold text-[#7D6033]">
                 {step.number}
               </span>
               <h3 className="mt-4 font-serif text-xl font-semibold text-[#111827]">
-                {step.number}. {step.title}
+                {step.title}
               </h3>
-              <p className="mt-3 text-sm sm:text-base text-[#4B5563] leading-relaxed">
+              <p className="mt-3 text-base text-[#4B5563] leading-relaxed">
                 {step.description}
               </p>
             </div>
