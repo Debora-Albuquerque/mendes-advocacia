@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+*.local
+
+# Local reference folders (keep public/fotos/ tracked)
+/fotos/
+/spec/
+
+# OS & Editor
+.DS_Store
+.vscode/
+.idea/

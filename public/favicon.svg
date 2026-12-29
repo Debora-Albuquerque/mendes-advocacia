@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect x="2" y="2" width="60" height="60" rx="6" fill="#0E1A2B" stroke="#B8925A" stroke-width="2"/>
+  <text
+    x="32"
+    y="39"
+    text-anchor="middle"
+    font-family="'Playfair Display', Georgia, 'Times New Roman', serif"
+    font-size="21"
+    font-weight="600"
+    letter-spacing="0.5"
+    fill="#B8925A"
+  >M&amp;N</text>
+</svg>
