@@ -2,35 +2,32 @@ import { WORKFLOW_STEPS } from '../data/content';
 
 export function HowWeWork() {
   return (
-    <section id="como-atuamos" className="bg-[#F8F7F4] py-16 md:py-24 scroll-mt-20">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="max-w-2xl">
-          <p className="text-sm font-semibold uppercase tracking-[0.16em] text-[#7D6033]">
-            Como Atuamos
-          </p>
-          <h2 className="mt-2 font-serif text-3xl sm:text-4xl font-semibold text-[#111827] leading-tight">
-            Método transparente da primeira conversa ao acompanhamento
-          </h2>
-        </div>
+    <section id="como-atuamos" className="bg-[#F8F7F4] py-6 lg:py-8 border-b border-[#E5E2DC] scroll-mt-20">
+      <div className="max-w-[1040px] mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 className="font-serif text-[clamp(1.375rem,1.15rem+0.9vw,1.75rem)] font-semibold text-[#0E1A2B] leading-tight">
+          Como atuamos
+        </h2>
 
-        <div className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6">
+        {/* Linha do tempo vertical com três etapas e um único número por etapa */}
+        <ol className="mt-6 relative border-l border-[#B8925A]/50 ml-3 sm:ml-4 space-y-6">
           {WORKFLOW_STEPS.map((step) => (
-            <div
-              key={step.number}
-              className="bg-[#FFFFFF] border border-[#E5E2DC] rounded-xl p-7 flex flex-col"
-            >
-              <span className="font-serif text-3xl font-semibold text-[#7D6033]">
+            <li key={step.number} className="pl-6 sm:pl-8 relative">
+              <span
+                className="absolute -left-[7px] top-1.5 w-3 h-3 rounded-full bg-[#F8F7F4] border-2 border-[#B8925A]"
+                aria-hidden="true"
+              />
+              <span className="font-serif text-[0.8125rem] font-semibold tracking-wider text-[#7D6033] block">
                 {step.number}
               </span>
-              <h3 className="mt-4 font-serif text-xl font-semibold text-[#111827]">
+              <h3 className="mt-0.5 font-serif text-[clamp(1.0625rem,1rem+0.3vw,1.1875rem)] font-semibold text-[#0E1A2B]">
                 {step.title}
               </h3>
-              <p className="mt-3 text-base text-[#4B5563] leading-relaxed">
+              <p className="mt-1 text-base text-[#4B5563] leading-relaxed max-w-[65ch]">
                 {step.description}
               </p>
-            </div>
+            </li>
           ))}
-        </div>
+        </ol>
       </div>
     </section>
   );

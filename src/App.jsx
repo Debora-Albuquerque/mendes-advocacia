@@ -1,25 +1,23 @@
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { PracticeAreas } from './components/PracticeAreas';
-import { AboutOffice } from './components/AboutOffice';
 import { HowWeWork } from './components/HowWeWork';
+import { AboutOffice } from './components/AboutOffice';
 import { FaqSection } from './components/FaqSection';
 import { ContactFooter } from './components/ContactFooter';
-import { WhatsAppFloat } from './components/WhatsAppFloat';
 
 export function App() {
   return (
-    <div className="min-h-screen flex flex-col bg-[#F8F7F4] text-[#111827]">
+    <div className="flex flex-col bg-[#F8F7F4] text-[#111827]">
       <Navbar />
-      <main className="flex-1">
+      <main>
         <Hero />
         <PracticeAreas />
-        <AboutOffice />
         <HowWeWork />
+        <AboutOffice />
         <FaqSection />
       </main>
       <ContactFooter />
-      <WhatsAppFloat />
     </div>
   );
 }

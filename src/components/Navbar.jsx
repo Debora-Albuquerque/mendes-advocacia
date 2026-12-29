@@ -11,45 +11,54 @@ export function Navbar() {
 
   return (
     <header className="sticky top-0 z-50 bg-[#0E1A2B]/95 backdrop-blur-md border-b border-white/10">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-16 md:h-20">
+      <div className="max-w-[1040px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex items-center justify-between gap-2 h-16 lg:h-[72px]">
           {/* Esquerda: Monograma + Nome */}
-          <a href="#" className="flex items-center gap-3 group shrink-0">
-            <div className="w-10 h-10 rounded-md border border-[#B8925A] bg-[#0E1A2B] flex items-center justify-center transition-colors group-hover:bg-[#B8925A]/10">
-              <span className="font-serif text-sm font-semibold tracking-wider text-[#B8925A]">
+          <a href="#" className="flex items-center gap-2.5 group min-w-0">
+            <div className="w-9 h-9 md:w-10 md:h-10 rounded-md border border-[#B8925A] bg-[#0E1A2B] flex items-center justify-center shrink-0 transition-colors group-hover:bg-[#B8925A]/10">
+              <span className="font-serif text-xs md:text-sm font-semibold tracking-wider text-[#B8925A]">
                 M&amp;N
               </span>
             </div>
-            <div className="flex flex-col">
-              <span className="font-serif text-base sm:text-lg font-semibold text-[#F8F7F4] leading-tight tracking-tight">
+            <div className="flex flex-col min-w-0">
+              <span className="font-serif text-sm sm:text-lg font-semibold text-[#F8F7F4] leading-tight tracking-tight truncate">
                 Mendes &amp; Nogueira
               </span>
-              <span className="text-[11px] text-[#CBD5E1] tracking-wide">
+              <span className="text-[11px] sm:text-xs text-[#CBD5E1] tracking-wide truncate">
                 Advocacia • OAB/SP 000.000
               </span>
             </div>
           </a>
 
           {/* Centro (Desktop): Links */}
-          <nav className="hidden lg:flex items-center gap-8" aria-label="Navegação principal">
+          <nav className="hidden lg:flex items-center gap-7" aria-label="Navegação principal">
             {NAV_LINKS.map((link) => (
               <a
                 key={link.href}
                 href={link.href}
-                className="text-sm font-medium text-[#CBD5E1] hover:text-[#B8925A] transition-colors"
+                className="text-sm font-medium text-[#CBD5E1] hover:text-[#B8925A] transition-colors whitespace-nowrap"
               >
                 {link.label}
               </a>
             ))}
           </nav>
 
-          {/* Direita: CTA Desktop + Hamburger Mobile */}
-          <div className="flex items-center gap-3">
+          {/* Direita: CTA compacto no mobile + completo no desktop + Hambúrguer */}
+          <div className="flex items-center gap-2 shrink-0">
             <a
               href={WHATSAPP_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="hidden md:inline-flex items-center justify-center min-h-[44px] px-5 py-2.5 bg-[#B8925A] hover:bg-[#9E7B47] text-[#0E1A2B] text-sm font-semibold rounded-lg transition-colors"
+              className="md:hidden inline-flex items-center justify-center min-h-[44px] px-3 py-2 bg-[#B8925A] hover:bg-[#9E7B47] text-[#0E1A2B] text-xs font-semibold rounded-lg transition-colors whitespace-nowrap"
+            >
+              Contato
+            </a>
+
+            <a
+              href={WHATSAPP_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hidden md:inline-flex items-center justify-center min-h-[44px] px-5 py-2.5 bg-[#B8925A] hover:bg-[#9E7B47] text-[#0E1A2B] text-sm font-semibold rounded-lg transition-colors whitespace-nowrap"
             >
               Entrar em contato
             </a>
