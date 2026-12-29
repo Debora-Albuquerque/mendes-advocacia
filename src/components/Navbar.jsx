@@ -11,8 +11,8 @@ export function Navbar() {
 
   return (
     <header className="sticky top-0 z-50 bg-[#0E1A2B]/95 backdrop-blur-md border-b border-white/10">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between gap-2 h-16 md:h-20">
+      <div className="max-w-[1040px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex items-center justify-between gap-2 h-16 lg:h-[72px]">
           {/* Esquerda: Monograma + Nome */}
           <a href="#" className="flex items-center gap-2.5 group min-w-0">
             <div className="w-9 h-9 md:w-10 md:h-10 rounded-md border border-[#B8925A] bg-[#0E1A2B] flex items-center justify-center shrink-0 transition-colors group-hover:bg-[#B8925A]/10">
