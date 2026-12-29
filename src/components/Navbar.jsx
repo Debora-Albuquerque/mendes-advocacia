@@ -11,55 +11,65 @@ export function Navbar() {
 
   return (
     <header className="sticky top-0 z-50 bg-[#0E1A2B]/95 backdrop-blur-md border-b border-white/10">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-16 md:h-20">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex items-center justify-between gap-2 h-16 md:h-20">
           {/* Esquerda: Monograma + Nome */}
-          <a href="#" className="flex items-center gap-3 group shrink-0">
-            <div className="w-10 h-10 rounded-md border border-[#B8925A] bg-[#0E1A2B] flex items-center justify-center transition-colors group-hover:bg-[#B8925A]/10">
-              <span className="font-serif text-sm font-semibold tracking-wider text-[#B8925A]">
+          <a href="#" className="flex items-center gap-2.5 group min-w-0">
+            <div className="w-9 h-9 md:w-10 md:h-10 rounded-md border border-[#B8925A] bg-[#0E1A2B] flex items-center justify-center shrink-0 transition-colors group-hover:bg-[#B8925A]/10">
+              <span className="font-serif text-xs md:text-sm font-semibold tracking-wider text-[#B8925A]">
                 M&amp;N
               </span>
             </div>
-            <div className="flex flex-col">
-              <span className="font-serif text-base sm:text-lg font-semibold text-[#F8F7F4] leading-tight tracking-tight">
+            <div className="flex flex-col min-w-0">
+              <span className="font-serif text-sm sm:text-lg font-semibold text-[#F8F7F4] leading-tight tracking-tight truncate">
                 Mendes &amp; Nogueira
               </span>
-              <span className="text-[11px] text-[#CBD5E1] tracking-wide">
+              <span className="text-[11px] sm:text-xs text-[#CBD5E1] tracking-wide truncate">
                 Advocacia • OAB/SP 000.000
               </span>
             </div>
           </a>
 
           {/* Centro (Desktop): Links */}
-          <nav className="hidden lg:flex items-center gap-8" aria-label="Navegação principal">
+          <nav className="hidden lg:flex items-center gap-7" aria-label="Navegação principal">
             {NAV_LINKS.map((link) => (
               <a
                 key={link.href}
                 href={link.href}
-                className="text-sm font-medium text-[#CBD5E1] hover:text-[#B8925A] transition-colors"
+                className="text-sm font-medium text-[#CBD5E1] hover:text-[#B8925A] transition-colors whitespace-nowrap"
               >
                 {link.label}
               </a>
             ))}
           </nav>
 
-          {/* Direita: CTA Desktop + Hamburger Mobile */}
-          <div className="flex items-center gap-3">
+          {/* Direita: CTA compacto no mobile + completo no desktop + Hambúrguer */}
+          <div className="flex items-center gap-2 shrink-0">
             <a
               href={WHATSAPP_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="hidden md:inline-flex items-center justify-center px-5 py-2.5 bg-[#B8925A] hover:bg-[#9E7B47] text-[#0E1A2B] text-sm font-semibold rounded-lg transition-colors"
+              className="md:hidden inline-flex items-center justify-center min-h-[44px] px-3 py-2 bg-[#B8925A] hover:bg-[#9E7B47] text-[#0E1A2B] text-xs font-semibold rounded-lg transition-colors whitespace-nowrap"
             >
-              Agendar Consulta
+              Contato
+            </a>
+
+            <a
+              href={WHATSAPP_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hidden md:inline-flex items-center justify-center min-h-[44px] px-5 py-2.5 bg-[#B8925A] hover:bg-[#9E7B47] text-[#0E1A2B] text-sm font-semibold rounded-lg transition-colors whitespace-nowrap"
+            >
+              Entrar em contato
             </a>
 
             <button
               type="button"
               onClick={() => setMobileOpen((prev) => !prev)}
-              className="lg:hidden inline-flex items-center justify-center p-2 rounded-lg text-[#F8F7F4] hover:bg-white/10 transition-colors"
+              className="lg:hidden inline-flex items-center justify-center min-w-[44px] min-h-[44px] p-2 rounded-lg text-[#F8F7F4] hover:bg-white/10 transition-colors"
               aria-label={mobileOpen ? 'Fechar menu' : 'Abrir menu'}
               aria-expanded={mobileOpen}
+              aria-controls="mobile-menu"
             >
               {mobileOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
             </button>
@@ -69,14 +79,14 @@ export function Navbar() {
 
       {/* Menu Mobile */}
       {mobileOpen && (
-        <div className="lg:hidden border-t border-white/10 bg-[#0E1A2B]">
+        <div id="mobile-menu" className="lg:hidden border-t border-white/10 bg-[#0E1A2B]">
           <nav className="px-4 py-4 space-y-1" aria-label="Navegação móvel">
             {NAV_LINKS.map((link) => (
               <a
                 key={link.href}
                 href={link.href}
                 onClick={handleLinkClick}
-                className="block px-3 py-2.5 rounded-lg text-sm font-medium text-[#F8F7F4] hover:bg-white/5 hover:text-[#B8925A] transition-colors"
+                className="flex items-center min-h-[44px] px-3 py-2.5 rounded-lg text-base font-medium text-[#F8F7F4] hover:bg-white/5 hover:text-[#B8925A] transition-colors"
               >
                 {link.label}
               </a>
@@ -87,9 +97,9 @@ export function Navbar() {
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={handleLinkClick}
-                className="flex items-center justify-center w-full px-4 py-2.5 bg-[#B8925A] hover:bg-[#9E7B47] text-[#0E1A2B] text-sm font-semibold rounded-lg transition-colors"
+                className="flex items-center justify-center w-full min-h-[44px] px-4 py-2.5 bg-[#B8925A] hover:bg-[#9E7B47] text-[#0E1A2B] text-base font-semibold rounded-lg transition-colors"
               >
-                Agendar Consulta
+                Entrar em contato
               </a>
             </div>
           </nav>

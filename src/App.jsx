@@ -1,11 +1,11 @@
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { PracticeAreas } from './components/PracticeAreas';
-import { AboutOffice } from './components/AboutOffice';
 import { HowWeWork } from './components/HowWeWork';
+import { AboutOffice } from './components/AboutOffice';
+import { ArticlesSection } from './components/ArticlesSection';
 import { FaqSection } from './components/FaqSection';
 import { ContactFooter } from './components/ContactFooter';
-import { WhatsAppFloat } from './components/WhatsAppFloat';
 
 export function App() {
   return (
@@ -14,12 +14,12 @@ export function App() {
       <main className="flex-1">
         <Hero />
         <PracticeAreas />
-        <AboutOffice />
         <HowWeWork />
+        <AboutOffice />
+        <ArticlesSection />
         <FaqSection />
       </main>
       <ContactFooter />
-      <WhatsAppFloat />
     </div>
   );
 }

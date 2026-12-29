@@ -1,10 +1,14 @@
 export const WHATSAPP_URL =
-  'https://wa.me/5511999999999?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20com%20o%20escrit%C3%B3rio%20Mendes%20%26%20Nogueira%20Advocacia.';
+  'https://wa.me/5511999999999?text=Ol%C3%A1!%20Gostaria%20de%20entrar%20em%20contato%20com%20o%20escrit%C3%B3rio%20Mendes%20%26%20Nogueira%20Advocacia.';
+
+export const MAPS_URL =
+  'https://www.google.com/maps/search/?api=1&query=Av.+Vereador+Narciso+Yague+Guimaraes,+Centro+Civico,+Mogi+das+Cruzes,+SP';
 
 export const NAV_LINKS = [
   { label: 'Áreas de Atuação', href: '#areas' },
-  { label: 'O Escritório', href: '#escritorio' },
   { label: 'Como Atuamos', href: '#como-atuamos' },
+  { label: 'O Escritório', href: '#escritorio' },
+  { label: 'Artigos', href: '#artigos' },
   { label: 'Dúvidas', href: '#duvidas' },
 ];
 
@@ -14,42 +18,36 @@ export const PRACTICE_AREAS = [
     title: 'Direito Empresarial e Contratos',
     description:
       'Elaboração e revisão de contratos, constituição societária e assessoria preventiva para empresas.',
-    iconName: 'Building2',
   },
   {
     id: 'civel',
     title: 'Direito Cível',
     description:
       'Atuação em responsabilidade civil, obrigações, indenizações e resolução de conflitos patrimoniais.',
-    iconName: 'Scale',
   },
   {
     id: 'patrimonial',
     title: 'Planejamento Patrimonial e Sucessório',
     description:
       'Inventários judiciais e extrajudiciais, testamentos e organização de bens familiares.',
-    iconName: 'Landmark',
   },
   {
     id: 'imobiliario',
     title: 'Direito Imobiliário',
     description:
       'Segurança jurídica em compra, venda, locação, regularização de imóveis e usucapião.',
-    iconName: 'Home',
   },
   {
     id: 'consumidor',
     title: 'Direito do Consumidor',
     description:
       'Defesa técnica em relações de consumo complexas, contratos bancários e planos de saúde.',
-    iconName: 'ShieldCheck',
   },
   {
     id: 'preventiva',
     title: 'Consultoria Preventiva',
     description:
       'Pareceres jurídicos e análise de riscos para evitar litígios e reduzir custos futuros.',
-    iconName: 'FileSearch',
   },
 ];
 
@@ -59,7 +57,7 @@ export const OFFICE_PILLARS = [
     description: 'Contato próximo com os advogados responsáveis pela condução do seu caso.',
   },
   {
-    title: 'Transparência total no acompanhamento processual',
+    title: 'Transparência no acompanhamento processual',
     description: 'Comunicação clara, objetiva e sem juridiquês em todas as movimentações.',
   },
   {
@@ -86,6 +84,27 @@ export const WORKFLOW_STEPS = [
     title: 'Execução e Acompanhamento',
     description:
       'Atuação diligente com atualizações periódicas e acesso direto à equipe responsável.',
+  },
+];
+
+export const ARTICLES = [
+  {
+    id: 'artigo-1',
+    topic: 'Direito Empresarial',
+    title: '[Título do artigo]',
+    summary: '[Resumo]',
+  },
+  {
+    id: 'artigo-2',
+    topic: 'Planejamento Patrimonial',
+    title: '[Título do artigo]',
+    summary: '[Resumo]',
+  },
+  {
+    id: 'artigo-3',
+    topic: 'Direito Imobiliário',
+    title: '[Título do artigo]',
+    summary: '[Resumo]',
   },
 ];
 
