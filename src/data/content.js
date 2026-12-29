@@ -50,6 +50,21 @@ export const PRACTICE_AREAS = [
   },
 ];
 
+export const OFFICE_PILLARS = [
+  {
+    title: 'Atendimento direto e personalizado',
+    description: 'Contato próximo com os advogados responsáveis pela condução do seu caso.',
+  },
+  {
+    title: 'Transparência no acompanhamento processual',
+    description: 'Comunicação clara, objetiva e sem juridiquês em todas as movimentações.',
+  },
+  {
+    title: 'Rigor técnico aliado à agilidade digital',
+    description: 'Atuação presencial em Mogi das Cruzes e atendimento digital estruturado para todo o país.',
+  },
+];
+
 export const WORKFLOW_STEPS = [
   {
     number: '01',

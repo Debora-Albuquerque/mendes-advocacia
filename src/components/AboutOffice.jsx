@@ -1,3 +1,5 @@
+import { OFFICE_PILLARS } from '../data/content';
+
 export function AboutOffice() {
   return (
     <section id="escritorio" className="bg-[#FFFFFF] py-6 lg:py-8 border-b border-[#E5E2DC] scroll-mt-20">
@@ -19,9 +21,32 @@ export function AboutOffice() {
             O escritório
           </h2>
 
-          <p className="mt-3 text-base text-[#4B5563] leading-relaxed">
-            Atendimento direto com os sócios e explicações claras, sem juridiquês.
-          </p>
+          <div className="mt-3 space-y-3 text-base text-[#4B5563] leading-relaxed">
+            <p>
+              O escritório <strong className="font-semibold text-[#111827]">Mendes &amp; Nogueira Advocacia</strong> nasceu
+              com o propósito de oferecer orientação jurídica sólida, acessível e alinhada às
+              necessidades reais de empresas e pessoas físicas.
+            </p>
+            <p>
+              Valorizamos o atendimento direto com os sócios responsáveis e a comunicação
+              clara — sem juridiquês desnecessário — para que cada cliente compreenda com
+              segurança as alternativas, os riscos e as etapas da sua demanda.
+            </p>
+          </div>
+
+          {/* Três diferenciais como lista simples, separada por fios */}
+          <ul className="mt-6 divide-y divide-[#E5E2DC] border-y border-[#E5E2DC]">
+            {OFFICE_PILLARS.map((pillar) => (
+              <li key={pillar.title} className="py-4">
+                <h3 className="font-serif text-[clamp(1.0625rem,1rem+0.3vw,1.1875rem)] font-semibold text-[#0E1A2B]">
+                  {pillar.title}
+                </h3>
+                <p className="mt-1 text-base text-[#4B5563] leading-relaxed">
+                  {pillar.description}
+                </p>
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
     </section>
